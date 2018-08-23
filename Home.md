@@ -6,8 +6,8 @@ You can share details of the code you have worked on by pointing us to your GitH
 We created a special file called _REFERENCES_ in our repository where you can share either your GitHub account or just repositories. Just:
 1. Fork the master branch
 2. Make changes to _REFERENCES_ file using the following syntax:
-* * NAME:YOUR_NAME EMAIL:VALID@EMAIL ACC:YOUR_GITHUB_ACCOUNT
-* * NAME:YOUR_NAME EMAIL:VALID@EMAIL REPO:YOUR_REPO
+* * NAME:YOUR_NAME  ACC:YOUR_GITHUB_ACCOUNT
+* * NAME:YOUR_NAME  REPO:YOUR_REPO
 3. Add a Pull request on the master branch
 ### Contribute with your code
 You can share your code by contributing directly on our repository. 
